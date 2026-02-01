@@ -1,5 +1,5 @@
 #!/bin/sh
-'''exec' "/home/kutmanbek/Рабочий стол/product_project/venv/bin/python3" "$0" "$@"
+'''exec' "/home/kutmanbek/Рабочий стол/product_project/venv/bin/python3.12" "$0" "$@"
 ' '''
 # -*- coding: utf-8 -*-
 import re
